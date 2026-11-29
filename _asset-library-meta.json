@@ -2,7 +2,7 @@
   "api_versions": {
     "v1": {
       "url": "_v1/asset-index.json",
-      "hash": "SHA256:e4b47db7e4743958a8483b328cb05e78f9a9c53684f89a5a1759a7896473d133"
+      "hash": "SHA256:5ead18ae336fac1aa38793e022bef4b1ea725fa1686d73936a72b7d78110eca2"
     }
   },
   "name": "Bradley Node Presets",

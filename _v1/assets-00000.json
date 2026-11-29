@@ -143678,47 +143678,6 @@
                     ]
                   },
                   {
-                    "name": "Socket_9",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Decimal Shift"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 6
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "Shift the decimal point of the above value by powers of 10. Applies division. \nFor example: 2 \u2192 divide by 100"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_INT",
-                        "value": 5
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 0
-                      }
-                    ]
-                  },
-                  {
                     "name": "Socket_7",
                     "type": "IDP_GROUP",
                     "value": [
@@ -151943,47 +151902,6 @@
                     ]
                   },
                   {
-                    "name": "Socket_8",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Decimal Shift"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 6
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "Shift the decimal point of the above value by powers of 10. Applies division. \nFor example: 2 \u2192 divide by 100"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_INT",
-                        "value": 5
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 0
-                      }
-                    ]
-                  },
-                  {
                     "name": "Socket_9",
                     "type": "IDP_GROUP",
                     "value": [
@@ -153949,47 +153867,6 @@
                     ]
                   },
                   {
-                    "name": "Socket_10",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Decimal Shift"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 6
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "Shift the decimal point of the above value by powers of 10. Applies division. For example: 2 \u2192 divide by 100"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_INT",
-                        "value": 5
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 0
-                      }
-                    ]
-                  },
-                  {
                     "name": "Socket_14",
                     "type": "IDP_GROUP",
                     "value": [
@@ -154011,22 +153888,22 @@
                       {
                         "name": "subtype",
                         "type": "IDP_INT",
-                        "value": 14
+                        "value": 65554
                       },
                       {
                         "name": "min",
                         "type": "IDP_FLOAT",
-                        "value": 10.0
+                        "value": 0.05000000074505806
                       },
                       {
                         "name": "max",
                         "type": "IDP_FLOAT",
-                        "value": 100.0
+                        "value": 10.0
                       },
                       {
                         "name": "default_value",
                         "type": "IDP_FLOAT",
-                        "value": 80.0
+                        "value": 0.30000001192092896
                       }
                     ]
                   },
@@ -211835,48 +211712,7 @@
                       {
                         "name": "default_value",
                         "type": "IDP_FLOAT",
-                        "value": 5.0
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_19",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Decimal Shift"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 6
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "Shift the decimal point of the above value by powers of 10. Applies division. For example: 2 \u2192 divide by 100"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_INT",
-                        "value": 5
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 2
+                        "value": 0.05000000074505806
                       }
                     ]
                   },
@@ -223221,47 +223057,6 @@
                     ]
                   },
                   {
-                    "name": "Socket_9",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Decimal Shift"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 6
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "Shift the decimal point of the above value by powers of 10. Applies division or Multiplication depending on mode. For example: 2 \u2192 divide by 100"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_INT",
-                        "value": 5
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 0
-                      }
-                    ]
-                  },
-                  {
                     "name": "Socket_8",
                     "type": "IDP_GROUP",
                     "value": [
@@ -233565,7 +233360,7 @@
                       {
                         "name": "subtype",
                         "type": "IDP_INT",
-                        "value": 0
+                        "value": 14
                       },
                       {
                         "name": "min",
@@ -233575,7 +233370,7 @@
                       {
                         "name": "max",
                         "type": "IDP_FLOAT",
-                        "value": 1.0
+                        "value": 100.0
                       },
                       {
                         "name": "default_value",
@@ -233907,47 +233702,6 @@
                         "name": "default_value",
                         "type": "IDP_FLOAT",
                         "value": 1.0
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_2",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Decimal Shift"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 6
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "Shift the decimal point of the above value by powers of 10. Applies division or Multiplication depending on mode. For example: 2 \u2192 divide by 100 or multiply by 100"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_INT",
-                        "value": 5
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 0
                       }
                     ]
                   },
@@ -276822,8 +276576,8 @@
     },
     {
       "path": "5.3/Bradley Preset@b5_3.blend",
-      "size_in_bytes": 6606118,
-      "hash": "SHA256:3f6935f0c73ed266aefb4ecc4ea7f55bfc7c1bc5349a853e133ceb48256a07ce",
+      "size_in_bytes": 6627379,
+      "hash": "SHA256:463273f6524a75d8025ac2d3f209a327b0ef8025d9e3618a3f3e070cd097bd38",
       "url": "5.3/Bradley%20Preset%40b5_3.blend",
       "blender_version": "5.3.31"
     }
