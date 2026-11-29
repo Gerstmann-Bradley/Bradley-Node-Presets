@@ -276423,6 +276423,47 @@
                     ]
                   },
                   {
+                    "name": "Socket_7",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Tile Step"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 6
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Horizontal distance between successive UDIM UV maps. Use 1 for standard layouts or 2 for book pages with separate front and back faces."
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_INT",
+                        "value": 1
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_INT",
+                        "value": 2
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_INT",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
                     "name": "Socket_3",
                     "type": "IDP_GROUP",
                     "value": [
@@ -276439,7 +276480,7 @@
                       {
                         "name": "description",
                         "type": "IDP_STRING",
-                        "value": ""
+                        "value": "By default, 0 disables looping, allowing the sequence to continue indefinitely.\nOtherwise, set the maximum tile count to repeat the sequence, allowing multiple photos to reuse the same tiles."
                       },
                       {
                         "name": "subtype",
@@ -276781,8 +276822,8 @@
     },
     {
       "path": "5.3/Bradley Preset@b5_3.blend",
-      "size_in_bytes": 6604831,
-      "hash": "SHA256:0db3b38c85e3218dc71c701298275515dbdbb28839b79f08a84bc4a80b02b3f3",
+      "size_in_bytes": 6606118,
+      "hash": "SHA256:3f6935f0c73ed266aefb4ecc4ea7f55bfc7c1bc5349a853e133ceb48256a07ce",
       "url": "5.3/Bradley%20Preset%40b5_3.blend",
       "blender_version": "5.3.31"
     }
