@@ -259119,6 +259119,225 @@
       }
     },
     {
+      "name": "Get Vector Axis",
+      "id_type": "NODETREE",
+      "files": [
+        "5.3/Bradley Preset@b5_3.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "meta": {
+        "catalog_id": "0b9d651f-8bf5-4327-b3d6-e8d9d52926e1",
+        "author": "Bradley_Animation",
+        "description": "Extracts the selected axis from a vector and outputs it as a vector, with the other axes set to zero.",
+        "license": "CC0 - Public Domain",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 0
+          },
+          {
+            "name": "properties",
+            "type": "IDP_GROUP",
+            "value": [
+              {
+                "name": "inputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Socket_0",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Custom Vector"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 1
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Uses UVMap by default"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": -3.4028234663852886e+38
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.4028234663852886e+38
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_ARRAY",
+                        "value": [
+                          -555.0,
+                          -555.0,
+                          -555.0
+                        ],
+                        "itemtype": "IDP_FLOAT"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_1",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Menu"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 15
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "items",
+                        "type": "IDP_GROUP",
+                        "value": [
+                          {
+                            "name": "X",
+                            "type": "IDP_GROUP",
+                            "value": [
+                              {
+                                "name": "value",
+                                "type": "IDP_INT",
+                                "value": 0
+                              },
+                              {
+                                "name": "description",
+                                "type": "IDP_STRING",
+                                "value": ""
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Y",
+                            "type": "IDP_GROUP",
+                            "value": [
+                              {
+                                "name": "value",
+                                "type": "IDP_INT",
+                                "value": 1
+                              },
+                              {
+                                "name": "description",
+                                "type": "IDP_STRING",
+                                "value": ""
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Z",
+                            "type": "IDP_GROUP",
+                            "value": [
+                              {
+                                "name": "value",
+                                "type": "IDP_INT",
+                                "value": 2
+                              },
+                              {
+                                "name": "description",
+                                "type": "IDP_STRING",
+                                "value": ""
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "panels",
+                "type": "IDP_GROUP",
+                "value": []
+              },
+              {
+                "name": "outputs",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Vector",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketVector"
+                  }
+                ]
+              },
+              {
+                "name": "output_sockets",
+                "type": "IDP_GROUP",
+                "value": [
+                  {
+                    "name": "Socket_3",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Vector"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 1
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": -3.4028234663852886e+38
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.4028234663852886e+38
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "name": "Interpolate Function",
       "id_type": "NODETREE",
       "files": [
@@ -264888,686 +265107,6 @@
       }
     },
     {
-      "name": "S_Noise Displacem",
-      "id_type": "NODETREE",
-      "files": [
-        "5.3/Bradley Preset@b5_3.blend"
-      ],
-      "bl_versions": {
-        "min": "5.3"
-      },
-      "meta": {
-        "catalog_id": "0b9d651f-8bf5-4327-b3d6-e8d9d52926e1",
-        "author": "Bradley_Animation",
-        "license": "CC0 - Public Domain",
-        "properties": [
-          {
-            "name": "type",
-            "type": "IDP_INT",
-            "value": 0
-          },
-          {
-            "name": "inputs",
-            "type": "IDP_GROUP",
-            "value": [
-              {
-                "name": "Vector",
-                "type": "IDP_STRING",
-                "value": "NodeSocketVector"
-              },
-              {
-                "name": "Custom Vector",
-                "type": "IDP_STRING",
-                "value": "NodeSocketVector"
-              },
-              {
-                "name": "Translate Coordinate",
-                "type": "IDP_STRING",
-                "value": "NodeSocketClosure"
-              },
-              {
-                "name": "Menu",
-                "type": "IDP_STRING",
-                "value": "NodeSocketMenu"
-              },
-              {
-                "name": "Seed",
-                "type": "IDP_STRING",
-                "value": "NodeSocketInt"
-              },
-              {
-                "name": "Freq",
-                "type": "IDP_STRING",
-                "value": "NodeSocketFloat"
-              },
-              {
-                "name": "Scale",
-                "type": "IDP_STRING",
-                "value": "NodeSocketFloat"
-              },
-              {
-                "name": "Falloff",
-                "type": "IDP_STRING",
-                "value": "NodeSocketFloat"
-              },
-              {
-                "name": "Detail",
-                "type": "IDP_STRING",
-                "value": "NodeSocketFloat"
-              },
-              {
-                "name": "Roughness",
-                "type": "IDP_STRING",
-                "value": "NodeSocketFloat"
-              },
-              {
-                "name": "Lacunarity",
-                "type": "IDP_STRING",
-                "value": "NodeSocketFloat"
-              },
-              {
-                "name": "Distortion",
-                "type": "IDP_STRING",
-                "value": "NodeSocketFloat"
-              }
-            ]
-          },
-          {
-            "name": "outputs",
-            "type": "IDP_GROUP",
-            "value": [
-              {
-                "name": "Vector",
-                "type": "IDP_STRING",
-                "value": "NodeSocketVector"
-              }
-            ]
-          },
-          {
-            "name": "properties",
-            "type": "IDP_GROUP",
-            "value": [
-              {
-                "name": "inputs",
-                "type": "IDP_GROUP",
-                "value": [
-                  {
-                    "name": "Socket_9",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Vector"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 1
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": -10000.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 10000.0
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_ARRAY",
-                        "value": [
-                          -555.0,
-                          -555.0,
-                          -555.0
-                        ],
-                        "itemtype": "IDP_FLOAT"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_10",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Custom Vector"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 1
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "Vector by Default"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": -10000.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 10000.0
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_ARRAY",
-                        "value": [
-                          -555.0,
-                          -555.0,
-                          -555.0
-                        ],
-                        "itemtype": "IDP_FLOAT"
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_50",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Translate Coordinate"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 18
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_49",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Menu"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 15
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "Type of Coordinate: Default Cartesian Vs. Polar Coordinate"
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "items",
-                        "type": "IDP_GROUP",
-                        "value": [
-                          {
-                            "name": "Default",
-                            "type": "IDP_GROUP",
-                            "value": [
-                              {
-                                "name": "value",
-                                "type": "IDP_INT",
-                                "value": 0
-                              },
-                              {
-                                "name": "description",
-                                "type": "IDP_STRING",
-                                "value": ""
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Polar",
-                            "type": "IDP_GROUP",
-                            "value": [
-                              {
-                                "name": "value",
-                                "type": "IDP_INT",
-                                "value": 1
-                              },
-                              {
-                                "name": "description",
-                                "type": "IDP_STRING",
-                                "value": ""
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_48",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Seed"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 6
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_INT",
-                        "value": -2147483648
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_INT",
-                        "value": 2147483647
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 0
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_2",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Freq"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": 0.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 1000.0
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 5.0
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_7",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Scale"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": 0.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 10000.0
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 1.0
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_11",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Falloff"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 15
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": 0.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 1.0
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 1.0
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_3",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Detail"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": 0.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 15.0
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 2.0
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_4",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Roughness"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 15
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": 0.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 1.0
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 0.5
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_5",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Lacunarity"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": 0.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 1000.0
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 2.0
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_6",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Distortion"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": -1000.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 1000.0
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 0.0
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "panels",
-                "type": "IDP_GROUP",
-                "value": [
-                  {
-                    "name": "open_12",
-                    "type": "IDP_BOOL",
-                    "value": true
-                  }
-                ]
-              },
-              {
-                "name": "outputs",
-                "type": "IDP_GROUP",
-                "value": [
-                  {
-                    "name": "Vector",
-                    "type": "IDP_STRING",
-                    "value": "NodeSocketVector"
-                  }
-                ]
-              },
-              {
-                "name": "output_sockets",
-                "type": "IDP_GROUP",
-                "value": [
-                  {
-                    "name": "Socket_0",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Vector"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 1
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": -3.4028234663852886e+38
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 3.4028234663852886e+38
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
       "name": "S_Normal Distortion",
       "id_type": "NODETREE",
       "files": [
@@ -268804,7 +268343,7 @@
                       {
                         "name": "default_value",
                         "type": "IDP_FLOAT",
-                        "value": 5.0
+                        "value": 0.5
                       }
                     ]
                   },
@@ -272545,7 +272084,7 @@
                       {
                         "name": "description",
                         "type": "IDP_STRING",
-                        "value": ""
+                        "value": "Using UVMap by default"
                       },
                       {
                         "name": "subtype",
@@ -273033,6 +272572,32 @@
                         "name": "default_value",
                         "type": "IDP_BOOL",
                         "value": true
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_32",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Use UVL"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Override Custom Vector for Noise with Attribute UVL"
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
                       }
                     ]
                   }
@@ -273815,7 +273380,7 @@
                       {
                         "name": "description",
                         "type": "IDP_STRING",
-                        "value": ""
+                        "value": "Uses Centered UVMap"
                       },
                       {
                         "name": "subtype",
@@ -276248,8 +275813,8 @@
     },
     {
       "path": "5.3/Bradley Preset@b5_3.blend",
-      "size_in_bytes": 6594105,
-      "hash": "SHA256:346fd6fa2795cd0dcc15f7f715525f6cd1060a6e4c9e80f8b9e482b9c2742dd8",
+      "size_in_bytes": 6605878,
+      "hash": "SHA256:70fa96ea4628323bb1cf0729949dd59def4ed06b66c2f4d57b61379e735d49d1",
       "url": "5.3/Bradley%20Preset%40b5_3.blend",
       "blender_version": "5.3.31"
     }
