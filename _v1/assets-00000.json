@@ -267943,6 +267943,11 @@
                     "name": "Alpha",
                     "type": "IDP_STRING",
                     "value": "NodeSocketFloat"
+                  },
+                  {
+                    "name": "Height",
+                    "type": "IDP_STRING",
+                    "value": "NodeSocketFloat"
                   }
                 ]
               },
@@ -267979,6 +267984,42 @@
                         "name": "name",
                         "type": "IDP_STRING",
                         "value": "Alpha"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": -3.4028234663852886e+38
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.4028234663852886e+38
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_67",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Height"
                       },
                       {
                         "name": "type",
@@ -276813,8 +276854,8 @@
     },
     {
       "path": "5.3/Bradley Preset@b5_3.blend",
-      "size_in_bytes": 6682972,
-      "hash": "SHA256:c273fb44466a077b5ba4cf38cc8fc566aaf0411d6dab6c6f944b25aad0d460b2",
+      "size_in_bytes": 6686455,
+      "hash": "SHA256:be9f0096766edf956de328a2081d9c636ebe6b28d0b470c2b85002bae942ed2d",
       "url": "5.3/Bradley%20Preset%40b5_3.blend",
       "blender_version": "5.3.31"
     }
