@@ -555,6 +555,9 @@ Musgrave
 
 Vector Seed
 -add implicit coordinate
+
+Curve Deformer
+-fix Absolute broken due to Menu change on Instance Bounds
 ****************************************************************************************************
 The Newest Test Demo Tree: ZG_18
 To Do:
